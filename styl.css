@@ -1,0 +1,106 @@
+
+* {
+    font-family: Garamond; 
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: Indigo;
+}
+
+header {
+    background-color: Indigo;
+    text-align: center;
+    padding: 2px;
+}
+
+#lewa, #prawa {
+    background-color: Indigo;
+    height: 600px;
+}
+
+#srodkowa {
+    background-color: black;
+    height: 600px;
+    overflow: scroll; 
+}
+
+
+
+main {
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+#lewa, #prawa {
+    flex: 1;     
+    min-width: 200px;
+}
+
+#srodkowa {
+    flex: 3;      
+    min-width: 400px;
+    
+}
+
+
+
+
+#stopka {
+    background-color: Indigo;
+    height: 250px;
+    clear: both; 
+}
+
+
+.punkty {
+    background-color: Tomato; 
+    border-radius: 50%;       
+    padding: 5px;             
+}
+
+li {
+    padding: 5px; 
+}
+
+.gra {
+    display: inline-block; 
+    text-align: center;
+    padding: 3px;
+}
+label {
+    font-size: 20px;
+}
+
+input {
+    margin: 20px;   
+    width: 150px;
+    height: 25px;
+    color: rgb(255, 255, 255);   
+    background-color: rgb(211, 135, 255);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 50px white;
+
+}
+input::placeholder{
+    color: rgb(255, 255, 255);
+}
+button {
+    margin: 20px;   
+    width: 150px;
+    height: 25px;
+    color: rgb(255, 255, 255);   
+    background-color: rgb(176, 39, 255);
+    border: 2px solid white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 50px white;
+}
+button:hover {
+    background-color: red;
+}
+
